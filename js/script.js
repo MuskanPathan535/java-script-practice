@@ -107,9 +107,60 @@
 //     }
 //     return count;
 // }
+// let ans=func("muskanaec");
+// console.log(ans);
 
-let ans=func("muskanaec");
-console.log(ans);
-func.forEach(str => {
-    console.log(str);
-});
+
+// array methods:-
+// let nums = [1,2,3,4,5];
+// nums.forEach(num => {
+//     console.log(num*num);
+// });
+
+// let arr = [1, 2, 3];
+// let newArr = arr.map((val) => {
+//     return val * 2;
+// });
+// console.log(newArr);
+
+
+// let arr = [1, 2, 3];
+// let newArr = arr.filter((val) => {
+//     return (val%2==0);
+// });
+// console.log(newArr);
+
+// const arr1= [1,2,3,4];
+// const initialval=0;
+// const suminitial = arr1.reduce(
+//     (accumulator,currentval)=> accumulator+currentval,
+//     initialval,
+// );
+// console.log(suminitial);
+
+// ques:-
+// const marks = [80,78,95,93,90];
+// const newarr = marks.filter((val)=>{
+//      return val>=90;
+// }
+// );
+// console.log(newarr);
+
+// ques:-
+// let n = prompt("Enter a number:");
+
+// // Create the array from 1 to n
+// let arr = [];
+// for (let i = 1; i <= n; i++) {
+//     arr[i - 1] = i;
+// }
+// const sum = arr.reduce((accumulator, currentValue) => {
+//     return accumulator + currentValue;
+// }, 0);
+// console.log("sum:",sum);
+// // Use reduce to calculate the product (factorial) of all numbers
+// const product = arr.reduce((accumulator, currentValue) => {
+//     return accumulator * currentValue;
+// }, 1);
+
+// console.log("Product of all numbers:", product);
