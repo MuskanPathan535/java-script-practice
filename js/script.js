@@ -164,3 +164,19 @@
 // }, 1);
 
 // console.log("Product of all numbers:", product);
+
+// change mode
+// let modebtn = document.querySelector("#modebtn");
+// let currmode = "light";
+// modebtn.addEventListener("click",()=>{
+//     if(currmode ==="light"){
+//         currmode = "dark";
+//         document.querySelector("body").classList.add("dark-mode");
+//     }
+//     else{
+//         currmode = "light";
+//         document.querySelector("body").classList.remove("dark-mode");
+//     }
+//     console.log(`Mode changed to: ${currmode}`);
+// });
+
